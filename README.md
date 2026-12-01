@@ -65,12 +65,12 @@ Online, I go by **Mr. Squirrely**. I love creating all types of things, from des
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#58](https://github.com/MrSquirrely/MuzzleUI/issues/58#issuecomment-7266920668) in [MrSquirrely/MuzzleUI](https://github.com/MrSquirrely/MuzzleUI)
-2. 🗣 Commented on [#52](https://github.com/MrSquirrely/MuzzleUI/issues/52#issuecomment-7266920408) in [MrSquirrely/MuzzleUI](https://github.com/MrSquirrely/MuzzleUI)
-3. 🔒 Closed issue [#50](https://github.com/MrSquirrely/MuzzleUI/issues/50) in [MrSquirrely/MuzzleUI](https://github.com/MrSquirrely/MuzzleUI)
-4. 🗣 Commented on [#50](https://github.com/MrSquirrely/MuzzleUI/issues/50#issuecomment-7266919597) in [MrSquirrely/MuzzleUI](https://github.com/MrSquirrely/MuzzleUI)
-5. 🔒 Closed issue [#35](https://github.com/MrSquirrely/MuzzleUI/issues/35) in [MrSquirrely/MuzzleUI](https://github.com/MrSquirrely/MuzzleUI)
-6. 🗣 Commented on [#35](https://github.com/MrSquirrely/MuzzleUI/issues/35#issuecomment-7266919106) in [MrSquirrely/MuzzleUI](https://github.com/MrSquirrely/MuzzleUI)
+1. 🔒 Closed issue [#23](https://github.com/MrSquirrely/Squirrel-Sizer/issues/23) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
+2. 🔒 Closed issue [#22](https://github.com/MrSquirrely/Squirrel-Sizer/issues/22) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
+3. 🔒 Closed issue [#21](https://github.com/MrSquirrely/Squirrel-Sizer/issues/21) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
+4. 🔒 Closed issue [#20](https://github.com/MrSquirrely/Squirrel-Sizer/issues/20) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
+5. 🔒 Closed issue [#19](https://github.com/MrSquirrely/Squirrel-Sizer/issues/19) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
+6. 🔒 Closed issue [#18](https://github.com/MrSquirrely/Squirrel-Sizer/issues/18) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech stack & tooling
