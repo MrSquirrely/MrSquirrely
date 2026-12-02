@@ -17,7 +17,7 @@
 Deep in the old woods, in a hollow lit by lantern and monitor glow, lives a squirrel known as **Mr. Squirrely**. By day and by moonlight I craft all manner of things: desktop software, web components and game dev tools. These days I'm learning the arcane art of Unity to build a video game, and forging dedicated tools for story writing and worldbuilding along the way.
 
 > [!NOTE]
-> **On AI & coding:** I enjoy using AI for brainstorming, automation, and specific utility tasks, but when it comes to writing code, I prefer crafting it by hand.
+> **On AI & coding:** I use AI to craft code, I know how to code myself but honestly the AI does it far better than I ever could, I test everything before it gets merged.
 
 <div align="center">
   <img src="./assets/header-quests.svg" width="100%" alt="The Quest Log">
