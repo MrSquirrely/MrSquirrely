@@ -65,12 +65,12 @@ Online, I go by **Mr. Squirrely**. I love creating all types of things, from des
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#23](https://github.com/MrSquirrely/Squirrel-Sizer/issues/23) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
-2. 🔒 Closed issue [#22](https://github.com/MrSquirrely/Squirrel-Sizer/issues/22) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
-3. 🔒 Closed issue [#21](https://github.com/MrSquirrely/Squirrel-Sizer/issues/21) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
-4. 🔒 Closed issue [#20](https://github.com/MrSquirrely/Squirrel-Sizer/issues/20) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
-5. 🔒 Closed issue [#19](https://github.com/MrSquirrely/Squirrel-Sizer/issues/19) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
-6. 🔒 Closed issue [#18](https://github.com/MrSquirrely/Squirrel-Sizer/issues/18) in [MrSquirrely/Squirrel-Sizer](https://github.com/MrSquirrely/Squirrel-Sizer)
+1. 🔒 Closed issue [#8](https://github.com/MrSquirrely/Honey-Liquid/issues/8) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
+2. 🔒 Closed issue [#7](https://github.com/MrSquirrely/Honey-Liquid/issues/7) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
+3. 🔒 Closed issue [#5](https://github.com/MrSquirrely/Honey-Liquid/issues/5) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
+4. 🔒 Closed issue [#4](https://github.com/MrSquirrely/Honey-Liquid/issues/4) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
+5. 🔒 Closed issue [#2](https://github.com/MrSquirrely/Honey-Liquid/issues/2) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
+6. 🎉 Merged PR [#10](https://github.com/MrSquirrely/Honey-Liquid/pull/10) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech stack & tooling
