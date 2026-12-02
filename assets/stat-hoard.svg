@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 88" width="268" height="88" role="img" aria-label="Hoard: Acorns &amp; Repos">
+  <title>Hoard: Acorns &amp; Repos</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#231640"/>
+      <stop offset="1" stop-color="#10222d"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .label { font: 700 11px Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Times New Roman', serif; letter-spacing: 2.6px; fill: #d9b36c; }
+    .value { font: 700 18px Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Times New Roman', serif; fill: #f6ead0; }
+    .bob { animation: bob 4s ease-in-out infinite; }
+    @keyframes bob { 0%, 100% { transform: translateY(-1.5px); } 50% { transform: translateY(1.5px); } }
+    .sway { animation: sway 6s ease-in-out infinite; }
+    @keyframes sway { 0%, 100% { transform: rotate(-9deg); } 50% { transform: rotate(9deg); } }
+    .beat { animation: beat 2.4s ease-in-out infinite; }
+    @keyframes beat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+    .twinkle { animation: twinkle 2.8s ease-in-out infinite; }
+    .twinkle.b { animation-delay: -1.4s; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .write { animation: write 3s ease-in-out infinite; }
+    @keyframes write { 0%, 100% { transform: translate(0, 0) rotate(0deg); } 25% { transform: translate(2px, -1px) rotate(4deg); } 75% { transform: translate(-1px, 1px) rotate(-3deg); } }
+    .jelly { animation: jelly 2.2s ease-in-out infinite; transform-origin: 0 15px; }
+    @keyframes jelly { 0%, 100% { transform: scale(1, 1); } 20% { transform: scale(1.14, 0.86); } 40% { transform: scale(0.9, 1.1); } 60% { transform: scale(1.05, 0.95); } 80% { transform: scale(0.98, 1.02); } }
+    .flapL { animation: flapL 0.9s ease-in-out infinite; transform-origin: -7px 0; }
+    .flapR { animation: flapR 0.9s ease-in-out infinite; transform-origin: 7px 0; }
+    @keyframes flapL { 0%, 100% { transform: rotate(10deg); } 50% { transform: rotate(-14deg); } }
+    @keyframes flapR { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(14deg); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="266" height="86" rx="14" fill="url(#bg)" stroke="#d9b36c" stroke-width="1.5"/>
+  <rect x="6" y="6" width="256" height="76" rx="10" fill="none" stroke="#d9b36c" stroke-opacity="0.3"/>
+  <path class="twinkle" d="M246,16 l1.2,3 3,1.2 -3,1.2 -1.2,3 -1.2,-3 -3,-1.2 3,-1.2 Z" fill="#f6ead0"/>
+  <path class="twinkle b" d="M232,64 l0.9,2.2 2.2,0.9 -2.2,0.9 -0.9,2.2 -0.9,-2.2 -2.2,-0.9 2.2,-0.9 Z" fill="#f6ead0"/>
+  <circle cx="46" cy="44" r="29" fill="#150f29" stroke="#ffd800" stroke-width="1.6"/>
+  <g transform="translate(46 44)"><g class="bob"><g transform="translate(0 -1) scale(0.72)"><g>
+  <path d="M-13,-4 C-13,14 -4,22 0,25 C4,22 13,14 13,-4 Z" fill="#e0a84a"/>
+  <path d="M-7,0 C-7,10 -3,16 -1,19" fill="none" stroke="#f6d089" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M-16,-3 C-16,-19 16,-19 16,-3 Z" fill="#8a5a2b"/>
+  <path d="M-11,-9 L-5,-4 M-4,-13 L2,-4 M4,-13 L9,-5" stroke="#6b431d" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M0,-15 C0,-20 2,-23 5,-25" fill="none" stroke="#6b431d" stroke-width="3" stroke-linecap="round"/>
+</g></g></g></g>
+  <text class="label" x="88" y="37">HOARD</text>
+  <text class="value" x="88" y="61">Acorns &amp; Repos</text>
+</svg>
