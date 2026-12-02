@@ -5,109 +5,106 @@
 </a>
 
 <p>
-  <a href="https://mrsquirrely.net"><img src="https://img.shields.io/badge/Website-mrsquirrely.net-ff218c?style=for-the-badge&labelColor=0d1117" alt="Website: mrsquirrely.net"></a>
-  <a href="https://squeakroar.com"><img src="https://img.shields.io/badge/Game_Studio-squeakroar.com-ffd800?style=for-the-badge&labelColor=0d1117" alt="Game studio: squeakroar.com"></a>
-  <a href="https://awoo.li/"><img src="https://img.shields.io/badge/Short_URLs-awoo.li-21b1ff?style=for-the-badge&labelColor=0d1117" alt="Short URLs: awoo.li"></a>
+  <img src="https://komarev.com/ghpvc/?username=MrSquirrely&label=Visitors+to+the+hollow&color=ff218c&style=flat-square" alt="Profile views">
+  <a href="https://github.com/MrSquirrely?tab=followers"><img src="https://img.shields.io/github/followers/MrSquirrely?label=Fellow+travellers&color=ffd800&labelColor=231640&style=flat-square" alt="GitHub followers"></a>
+  <a href="https://github.com/MrSquirrely?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMrSquirrely&query=%24.public_repos&label=Tomes+in+the+library&color=21b1ff&labelColor=231640&style=flat-square" alt="Public repositories"></a>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=MrSquirrely&label=Profile+views&color=ff218c&style=flat-square" alt="Profile views">
-  <a href="https://github.com/MrSquirrely?tab=followers"><img src="https://img.shields.io/github/followers/MrSquirrely?label=Followers&color=ffd800&style=flat-square" alt="GitHub followers"></a>
-  <a href="https://github.com/MrSquirrely?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMrSquirrely&query=%24.public_repos&label=Public+repos&color=21b1ff&style=flat-square" alt="Public repositories"></a>
-</p>
+<img src="./assets/header-tale.svg" width="100%" alt="The Tale So Far">
 
 </div>
 
-## 🐿️ About me
-
-Online, I go by **Mr. Squirrely**. I love creating all types of things, from desktop software and web components to game dev tools. Right now I'm learning Unity to build a video game, and making dedicated tools for story writing and worldbuilding along the way.
+Deep in the old woods, in a hollow lit by lantern and monitor glow, lives a squirrel known as **Mr. Squirrely**. By day and by moonlight I craft all manner of things: desktop software, web components and game dev tools. These days I'm learning the arcane art of Unity to build a video game, and forging dedicated tools for story writing and worldbuilding along the way.
 
 > [!NOTE]
 > **On AI & coding:** I use AI to craft code, I know how to code myself but honestly the AI does it far better than I ever could, I test everything before it gets merged.
 
-## 🔭 What I'm working on
+<div align="center">
+  <img src="./assets/header-quests.svg" width="100%" alt="The Quest Log">
+</div>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📖 <a href="https://github.com/MrSquirrely/WritingIDE">WritingIDE</a></h3>
+      <h3><img src="./assets/quest-writingide.svg" width="44" height="44" align="absmiddle" alt=""> <a href="https://github.com/MrSquirrely/WritingIDE">WritingIDE</a></h3>
       An IDE for novelists, modelled on Visual Studio: chapters, story elements, IntelliSense for your world, a grammar engine, planning tools and plugins.
       <br><br>
-      <img src="https://img.shields.io/github/last-commit/MrSquirrely/WritingIDE?style=flat-square&color=ff218c&labelColor=0d1117" alt="Last commit">
-      <img src="https://img.shields.io/github/stars/MrSquirrely/WritingIDE?style=flat-square&color=ffd800&labelColor=0d1117" alt="Stars">
+      <img src="https://img.shields.io/github/last-commit/MrSquirrely/WritingIDE?style=flat-square&color=ff218c&labelColor=231640" alt="Last commit">
+      <img src="https://img.shields.io/github/stars/MrSquirrely/WritingIDE?style=flat-square&color=ffd800&labelColor=231640" alt="Stars">
     </td>
     <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/MrSquirrely/WritingIDE-Plugins">WritingIDE Plugins</a></h3>
-      Plugins for WritingIDE: ambient soundscapes, a map maker, gamification and genre rule packs.
+      <h3><img src="./assets/quest-muzzleui.svg" width="44" height="44" align="absmiddle" alt=""> <a href="https://github.com/MrSquirrely/MuzzleUI">MuzzleUI</a></h3>
+      A cozy, minimalist, pastel WPF design system with jelly-physics animations on every control.
       <br><br>
-      <img src="https://img.shields.io/github/last-commit/MrSquirrely/WritingIDE-Plugins?style=flat-square&color=ff218c&labelColor=0d1117" alt="Last commit">
-      <img src="https://img.shields.io/github/stars/MrSquirrely/WritingIDE-Plugins?style=flat-square&color=ffd800&labelColor=0d1117" alt="Stars">
+      <img src="https://img.shields.io/github/last-commit/MrSquirrely/MuzzleUI?style=flat-square&color=ff218c&labelColor=231640" alt="Last commit">
+      <img src="https://img.shields.io/github/stars/MrSquirrely/MuzzleUI?style=flat-square&color=ffd800&labelColor=231640" alt="Stars">
+      <a href="https://www.nuget.org/packages/Muzzle.Theme"><img src="https://img.shields.io/nuget/v/Muzzle.Theme?style=flat-square&color=21b1ff&labelColor=231640" alt="NuGet version"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚩 <a href="https://github.com/MrSquirrely/Flags">Flags</a></h3>
-      A Razor component library that renders waving, animated flags in web apps.
+      <h3><img src="./assets/quest-omniread.svg" width="44" height="44" align="absmiddle" alt=""> <a href="https://github.com/MrSquirrely/OmniRead">OmniRead</a></h3>
+      A WPF book reader for Windows 11: EPUB, FB2, PDF, Markdown, text, HTML, Word and RTF, with a library, bookmarks, search, an offline dictionary and read aloud.
       <br><br>
-      <img src="https://img.shields.io/github/last-commit/MrSquirrely/Flags?style=flat-square&color=ff218c&labelColor=0d1117" alt="Last commit">
-      <img src="https://img.shields.io/github/stars/MrSquirrely/Flags?style=flat-square&color=ffd800&labelColor=0d1117" alt="Stars">
+      <img src="https://img.shields.io/github/last-commit/MrSquirrely/OmniRead?style=flat-square&color=ff218c&labelColor=231640" alt="Last commit">
+      <img src="https://img.shields.io/github/stars/MrSquirrely/OmniRead?style=flat-square&color=ffd800&labelColor=231640" alt="Stars">
     </td>
     <td width="50%" valign="top">
-      <h3>📺 <a href="https://github.com/MrSquirrely/AsciiConverter">Ascii Converter</a></h3>
-      A utility that converts video into live ASCII art text.
+      <h3><img src="./assets/quest-skynut.svg" width="44" height="44" align="absmiddle" alt=""> SkyNut</h3>
+      A fully automated Bluesky bot library. Skynet, but for squirrels.
       <br><br>
-      <img src="https://img.shields.io/github/last-commit/MrSquirrely/AsciiConverter?style=flat-square&color=ff218c&labelColor=0d1117" alt="Last commit">
-      <img src="https://img.shields.io/github/stars/MrSquirrely/AsciiConverter?style=flat-square&color=ffd800&labelColor=0d1117" alt="Stars">
+      <img src="https://img.shields.io/badge/status-in_the_workshop-ffd800?style=flat-square&labelColor=231640" alt="Status: in the workshop">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/quest-blueskyhandles.svg" width="44" height="44" align="absmiddle" alt=""> <a href="https://knot.pet">BlueskyHandles</a></h3>
+      Custom <code>.pet</code> handles for Bluesky. Pick a name, point it at your account, and keep your followers and posts.
+      <br><br>
+      <a href="https://knot.pet"><img src="https://img.shields.io/badge/live_at-knot.pet-21b1ff?style=flat-square&labelColor=231640" alt="Live at knot.pet"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/quest-secret.svg" width="44" height="44" align="absmiddle" alt=""> A secret game project</h3>
+      Sealed with wax and guarded by a very small dragon. More will be revealed when the stars align.
+      <br><br>
+      <img src="https://img.shields.io/badge/status-shrouded_in_mystery-ff218c?style=flat-square&labelColor=231640" alt="Status: shrouded in mystery">
     </td>
   </tr>
 </table>
 
-## ⚡ Recent activity
+<div align="center">
 
-<!--START_SECTION:activity-->
-1. 🔒 Closed issue [#8](https://github.com/MrSquirrely/Honey-Liquid/issues/8) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
-2. 🔒 Closed issue [#7](https://github.com/MrSquirrely/Honey-Liquid/issues/7) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
-3. 🔒 Closed issue [#5](https://github.com/MrSquirrely/Honey-Liquid/issues/5) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
-4. 🔒 Closed issue [#4](https://github.com/MrSquirrely/Honey-Liquid/issues/4) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
-5. 🔒 Closed issue [#2](https://github.com/MrSquirrely/Honey-Liquid/issues/2) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
-6. 🎉 Merged PR [#10](https://github.com/MrSquirrely/Honey-Liquid/pull/10) in [MrSquirrely/Honey-Liquid](https://github.com/MrSquirrely/Honey-Liquid)
-<!--END_SECTION:activity-->
-
-## 🛠️ Tech stack & tooling
+<img src="./assets/header-realms.svg" width="100%" alt="Portals &amp; Realms">
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,unity,html,css,js,docker,git,github,visualstudio,rider" alt="C#, .NET, Unity, HTML, CSS, JavaScript, Docker, Git, GitHub, Visual Studio, Rider">
+  <a href="https://mrsquirrely.net"><img src="./assets/realm-home.svg" alt="Home hollow: mrsquirrely.net"></a>
+  <a href="https://furrybois.com"><img src="./assets/realm-furrybois.svg" alt="Gaming guild: furrybois.com"></a>
+  <a href="https://knot.pet"><img src="./assets/realm-knot.svg" alt="Bluesky names: knot.pet"></a>
+  <a href="https://awoo.li/"><img src="./assets/realm-awoo.svg" alt="Short URLs: awoo.li"></a>
+  <a href="http://treehouse.li/"><img src="./assets/realm-treehouse.svg" alt="Game server: treehouse.li"></a>
 </p>
 
-`C#` • `.NET` • `WPF` • `XAML` • `Razor` • `Unity`
+<img src="./assets/header-sheet.svg" width="100%" alt="Character Sheet">
 
-## 🐍 My contributions, as a snack
+<p>
+  <img src="./assets/stat-pronouns.svg" alt="Pronouns: He/Him">
+  <img src="./assets/stat-identity.svg" alt="Identity: Pan Pride">
+  <img src="./assets/stat-homeland.svg" alt="Homeland: Indiana">
+  <img src="./assets/stat-species.svg" alt="Species: Squirrel">
+  <img src="./assets/stat-class.svg" alt="Class: Code Artificer">
+  <img src="./assets/stat-hoard.svg" alt="Hoard: Acorns &amp; Repos">
+</p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrSquirrely/MrSquirrely/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MrSquirrely/MrSquirrely/output/snake.svg">
-    <img src="https://raw.githubusercontent.com/MrSquirrely/MrSquirrely/output/snake.svg" width="100%" alt="A snake eating my GitHub contribution graph">
-  </picture>
 </div>
 
-## 🌐 Around the web
-
-- 🏠 **[Main website](https://mrsquirrely.net)**
-- 🎨 **[Game studio](https://squeakroar.com)**
-- 🔗 **[Short URL platform](https://awoo.li/)**
-- 🎮 **[Gaming server](http://treehouse.li/)**
-
-## 💬 Quick info
-
-- 😄 **Pronouns:** He/Him
-- 💖💛💙 **Identity:** Pan Pride
-- 📍 **Location:** Indiana
-
 <details>
-<summary>🌰 <b>Squirrel fact</b> (click to crack it open)</summary>
+<summary>🌰 <b>Squirrel lore</b> (click to crack it open)</summary>
 <br>
 
 Squirrels accidentally plant thousands of new trees every year simply by forgetting where they buried their acorns!
 
 </details>
+
+<div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="May your acorns be many and your bugs be few.">
+</div>

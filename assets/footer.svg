@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 84" width="840" height="84" role="img" aria-label="May your acorns be many and your bugs be few.">
+  <title>May your acorns be many and your bugs be few.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#231640"/>
+      <stop offset="1" stop-color="#10222d"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .wish { font: italic 20px Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Times New Roman', serif; fill: #f6ead0; }
+    .fly { fill: #ffe66b; animation: drift 9s ease-in-out infinite, glow 2.6s ease-in-out infinite; }
+    .f1 { animation-delay: -2s, -0.6s; }
+    .f2 { animation-delay: -4.5s, -1.2s; }
+    .f3 { animation-delay: -6.5s, -1.9s; }
+    @keyframes drift { 0%, 100% { transform: translate(0, 0); } 25% { transform: translate(10px, -8px); } 50% { transform: translate(18px, 3px); } 75% { transform: translate(6px, 9px); } }
+    @keyframes glow { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+    .bob { animation: bob 4s ease-in-out infinite; }
+    .bob.b { animation-delay: -2s; }
+    @keyframes bob { 0%, 100% { transform: translateY(-2px) rotate(-5deg); } 50% { transform: translateY(2px) rotate(5deg); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="838" height="82" rx="16" fill="url(#bg)" stroke="#d9b36c" stroke-width="1.5"/>
+  <rect x="6" y="6" width="828" height="72" rx="12" fill="none" stroke="#d9b36c" stroke-opacity="0.3"/>
+  <g transform="translate(60 30)"><circle class="fly f0" r="2.2"/></g><g transform="translate(130 58)"><circle class="fly f1" r="2.2"/></g><g transform="translate(210 22)"><circle class="fly f2" r="2.2"/></g><g transform="translate(640 26)"><circle class="fly f3" r="2.2"/></g><g transform="translate(716 56)"><circle class="fly f0" r="2.2"/></g><g transform="translate(786 30)"><circle class="fly f1" r="2.2"/></g><g transform="translate(300 64)"><circle class="fly f2" r="2.2"/></g><g transform="translate(560 62)"><circle class="fly f3" r="2.2"/></g>
+  <g transform="translate(140 41)"><g class="bob"><g transform="scale(0.62)"><g>
+  <path d="M-13,-4 C-13,14 -4,22 0,25 C4,22 13,14 13,-4 Z" fill="#e0a84a"/>
+  <path d="M-7,0 C-7,10 -3,16 -1,19" fill="none" stroke="#f6d089" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M-16,-3 C-16,-19 16,-19 16,-3 Z" fill="#8a5a2b"/>
+  <path d="M-11,-9 L-5,-4 M-4,-13 L2,-4 M4,-13 L9,-5" stroke="#6b431d" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M0,-15 C0,-20 2,-23 5,-25" fill="none" stroke="#6b431d" stroke-width="3" stroke-linecap="round"/>
+</g></g></g></g>
+  <g transform="translate(700 41)"><g class="bob b"><g transform="scale(0.62)"><g>
+  <path d="M-13,-4 C-13,14 -4,22 0,25 C4,22 13,14 13,-4 Z" fill="#e0a84a"/>
+  <path d="M-7,0 C-7,10 -3,16 -1,19" fill="none" stroke="#f6d089" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M-16,-3 C-16,-19 16,-19 16,-3 Z" fill="#8a5a2b"/>
+  <path d="M-11,-9 L-5,-4 M-4,-13 L2,-4 M4,-13 L9,-5" stroke="#6b431d" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M0,-15 C0,-20 2,-23 5,-25" fill="none" stroke="#6b431d" stroke-width="3" stroke-linecap="round"/>
+</g></g></g></g>
+  <text class="wish" x="420" y="48" text-anchor="middle">May your acorns be many and your bugs be few.</text>
+  <rect x="340" y="75" width="160" height="2" fill="#ff218c"/><rect x="340" y="77" width="160" height="2" fill="#ffd800"/><rect x="340" y="79" width="160" height="2" fill="#21b1ff"/>
+</svg>

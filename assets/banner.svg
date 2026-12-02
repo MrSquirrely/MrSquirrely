@@ -1,132 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200" role="img" aria-label="Hi there, I'm James, also known as Mr. Squirrely">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="Hi there, I'm James, also known as Mr. Squirrely">
   <title>Hi there, I'm James - aka Mr. Squirrely</title>
   <defs>
-    <clipPath id="card">
-      <rect width="840" height="200" rx="16"/>
-    </clipPath>
-    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#ff218c" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#ff218c" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#21b1ff" stop-opacity="0.5"/>
+    <clipPath id="card"><rect width="840" height="220" rx="16"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1140"/>
+      <stop offset="0.6" stop-color="#1d2a55"/>
+      <stop offset="1" stop-color="#14394a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe9a8" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#ff7ac0" stop-opacity="0.16"/>
       <stop offset="1" stop-color="#21b1ff" stop-opacity="0"/>
     </radialGradient>
-    <g id="acorn">
-      <path d="M-13,-4 C-13,14 -4,22 0,25 C4,22 13,14 13,-4 Z" fill="#e0a84a"/>
-      <path d="M-7,0 C-7,10 -3,16 -1,19" fill="none" stroke="#f6d089" stroke-width="2.5" stroke-linecap="round"/>
-      <path d="M-16,-3 C-16,-19 16,-19 16,-3 Z" fill="#8a5a2b"/>
-      <path d="M-11,-9 L-5,-4 M-4,-13 L2,-4 M4,-13 L9,-5" stroke="#6b431d" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M0,-15 C0,-20 2,-23 5,-25" fill="none" stroke="#6b431d" stroke-width="3" stroke-linecap="round"/>
-    </g>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd6ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7fd6ff" stop-opacity="0.16"/>
+    </linearGradient>
   </defs>
-
   <style>
-    .title { font: 700 40px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
-    .mono { font: 21px ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, "Liberation Mono", Menlo, monospace; }
-    .prompt { fill: #ff218c; }
-    .typed { fill: #ffd800; }
-    .caret { fill: #21b1ff; animation: blink 0.9s steps(1) infinite; }
+    .title { font: 700 42px Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Times New Roman', serif; fill: #f6ead0; }
+    .phrase { font: italic 22px Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Times New Roman', serif; fill: #ffd800; opacity: 0; animation: show 16s ease-in-out infinite; }
+    .p2 { animation-delay: -12s; }
+    .p3 { animation-delay: -8s; }
+    .p4 { animation-delay: -4s; }
+    @keyframes show { 0% { opacity: 0; } 3%, 21% { opacity: 1; } 25%, 100% { opacity: 0; } }
 
-    /* Four phrases share one 16s loop; each owns a 4s slot. Negative delays start every phrase mid-loop, so none of them sits visible while waiting for its turn. */
-    .phrase { opacity: 0; animation: show 16s steps(1) infinite; }
-    .cover { fill: #0d1117; animation: type 16s infinite; }
-    .p2, .p2 .cover, .p2 .slide { animation-delay: -12s; }
-    .p3, .p3 .cover, .p3 .slide { animation-delay: -8s; }
-    .p4, .p4 .cover, .p4 .slide { animation-delay: -4s; }
+    .star { fill: #f6ead0; animation: twinkle 3.6s ease-in-out infinite; }
+    .s1 { animation-delay: -0.9s; }
+    .s2 { animation-delay: -1.8s; }
+    .s3 { animation-delay: -2.7s; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.15; } 50% { opacity: 0.9; } }
 
-    /* steps(N) = one step per character, so the cover and caret move a letter at a time. */
-    .p1 .cover { transform-origin: 290.2px 0; animation-timing-function: steps(17); }
-    .p2 .cover { transform-origin: 340.6px 0; animation-timing-function: steps(21); }
-    .p3 .cover { transform-origin: 466.6px 0; animation-timing-function: steps(31); }
-    .p4 .cover { transform-origin: 491.8px 0; animation-timing-function: steps(33); }
-    .p1 .slide { animation: slide1 16s steps(17) infinite; }
-    .p2 .slide { animation: slide2 16s steps(21) -12s infinite; }
-    .p3 .slide { animation: slide3 16s steps(31) -8s infinite; }
-    .p4 .slide { animation: slide4 16s steps(33) -4s infinite; }
+    .halo { animation: pulse 7s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
 
-    @keyframes show { 0% { opacity: 1; } 25%, 100% { opacity: 0; } }
-    @keyframes type { 0% { transform: scaleX(1); } 9%, 20% { transform: scaleX(0); } 24%, 100% { transform: scaleX(1); } }
-    @keyframes slide1 { 0% { transform: translateX(0); } 9%, 20% { transform: translateX(214.2px); } 24%, 100% { transform: translateX(0); } }
-    @keyframes slide2 { 0% { transform: translateX(0); } 9%, 20% { transform: translateX(264.6px); } 24%, 100% { transform: translateX(0); } }
-    @keyframes slide3 { 0% { transform: translateX(0); } 9%, 20% { transform: translateX(390.6px); } 24%, 100% { transform: translateX(0); } }
-    @keyframes slide4 { 0% { transform: translateX(0); } 9%, 20% { transform: translateX(415.8px); } 24%, 100% { transform: translateX(0); } }
-    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+    .fly { fill: #ffe66b; animation: drift 9s ease-in-out infinite, glow 2.6s ease-in-out infinite; }
+    .f1 { animation-delay: -2s, -0.6s; }
+    .f2 { animation-delay: -4.5s, -1.2s; }
+    .f3 { animation-delay: -6.5s, -1.9s; }
+    @keyframes drift { 0%, 100% { transform: translate(0, 0); } 25% { transform: translate(10px, -8px); } 50% { transform: translate(18px, 3px); } 75% { transform: translate(6px, 9px); } }
+    @keyframes glow { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
 
-    .float { animation: float 6s ease-in-out infinite; }
-    .float.b { animation-duration: 7.5s; animation-delay: -2s; }
-    .float.c { animation-duration: 5s; animation-delay: -3.5s; }
-    @keyframes float { 0%, 100% { transform: translateY(-7px) rotate(-6deg); } 50% { transform: translateY(7px) rotate(6deg); } }
+    .tail { animation: breathe 5s ease-in-out infinite; transform-origin: 670px 150px; }
+    @keyframes breathe { 0%, 100% { transform: rotate(-0.8deg); } 50% { transform: rotate(0.8deg); } }
 
-    .glow { animation: pulse 8s ease-in-out infinite; }
-    .glow.b { animation-delay: -4s; }
-    @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-
-    .spark { fill: #f0f6fc; animation: twinkle 3.2s ease-in-out infinite; }
-    .spark.b { animation-delay: -1.1s; }
-    .spark.c { animation-delay: -2.2s; }
-    @keyframes twinkle { 0%, 100% { opacity: 0.1; } 50% { opacity: 0.85; } }
-
+    .rune { fill: #ff218c; animation: twinkle 4s ease-in-out infinite; }
     .stripes { animation: shimmer 5s ease-in-out infinite; }
     @keyframes shimmer { 0%, 100% { opacity: 0.8; } 50% { opacity: 1; } }
 
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
       .p1 { opacity: 1; }
-      .p1 .cover { transform: scaleX(0); }
-      .p1 .slide { transform: translateX(214.2px); }
     }
   </style>
 
   <g clip-path="url(#card)">
-    <rect width="840" height="200" fill="#0d1117"/>
+    <rect width="840" height="220" fill="url(#sky)"/>
+    <circle class="star s0" cx="20" cy="120.5" r="1.1"/><circle class="star s1" cx="188.4" cy="97.5" r="1.4"/><circle class="star s2" cx="283.4" cy="100.2" r="1.7"/><circle class="star s3" cx="454.3" cy="92.1" r="1.5"/><circle class="star s0" cx="673.4" cy="39" r="1.2"/><circle class="star s1" cx="586.3" cy="93.8" r="0.8"/><circle class="star s2" cx="567.1" cy="66.1" r="1.9"/><circle class="star s3" cx="665.9" cy="24.7" r="1.4"/><circle class="star s0" cx="758.5" cy="92.6" r="1.5"/><circle class="star s1" cx="481.9" cy="119.4" r="1.9"/><circle class="star s2" cx="317.8" cy="50.2" r="1.8"/><circle class="star s3" cx="285.8" cy="28.3" r="1.1"/><circle class="star s0" cx="362.8" cy="45.4" r="1.9"/><circle class="star s1" cx="465.9" cy="97.5" r="1.8"/><circle class="star s2" cx="66.9" cy="42.8" r="1.4"/><circle class="star s3" cx="427" cy="60.6" r="1"/><circle class="star s0" cx="747.2" cy="16.6" r="1.2"/><circle class="star s1" cx="295.3" cy="89.7" r="1.9"/><circle class="star s2" cx="431.9" cy="29.9" r="1.2"/><circle class="star s3" cx="246.9" cy="53.7" r="1.3"/><circle class="star s0" cx="286.1" cy="73.8" r="1.5"/><circle class="star s1" cx="206.6" cy="118.8" r="1.3"/><circle class="star s2" cx="710.4" cy="86.2" r="1.5"/><circle class="star s3" cx="433" cy="70.6" r="1.6"/><circle class="star s0" cx="771.7" cy="57.6" r="1.6"/><circle class="star s1" cx="220.9" cy="80.4" r="1.2"/><circle class="star s2" cx="284.5" cy="57" r="1.7"/><circle class="star s3" cx="722" cy="23.3" r="1.8"/><circle class="star s0" cx="82.2" cy="58.8" r="0.9"/><circle class="star s1" cx="82.3" cy="129.5" r="1"/><circle class="star s2" cx="525.9" cy="27.3" r="1.3"/><circle class="star s3" cx="494.3" cy="26.5" r="1.9"/><circle class="star s0" cx="727.7" cy="116.9" r="1.9"/><circle class="star s1" cx="746.2" cy="101.3" r="1.1"/><circle class="star s2" cx="28.4" cy="39.8" r="0.8"/><circle class="star s3" cx="21.3" cy="84" r="1"/><circle class="star s0" cx="612.9" cy="68.7" r="1.6"/><circle class="star s1" cx="210.4" cy="115.9" r="1"/><circle class="star s2" cx="319.2" cy="117.3" r="0.9"/><circle class="star s3" cx="411.4" cy="10.4" r="1.9"/><circle class="star s0" cx="529.5" cy="120.7" r="0.7"/><circle class="star s1" cx="740" cy="32.6" r="2"/><circle class="star s2" cx="472.2" cy="91.5" r="1"/><circle class="star s3" cx="198.2" cy="35.1" r="1.4"/><circle class="star s0" cx="61.9" cy="102.3" r="1.6"/><circle class="star s1" cx="591.3" cy="69.8" r="0.7"/>
 
-    <!-- Soft glows, kept to the right so the typed line sits on a flat background. -->
-    <circle class="glow" cx="650" cy="40" r="130" fill="url(#glowPink)"/>
-    <circle class="glow b" cx="780" cy="170" r="130" fill="url(#glowBlue)"/>
+    <circle class="halo" cx="676" cy="92" r="150" fill="url(#halo)"/>
+    <circle cx="676" cy="92" r="60" fill="#f9eec8"/>
+    <g fill="#e6d6a2" opacity="0.7"><circle cx="654" cy="70" r="9"/><circle cx="700" cy="112" r="12"/><circle cx="704" cy="66" r="5"/><circle cx="660" cy="118" r="5"/></g>
 
-    <circle class="spark" cx="560" cy="48" r="2"/>
-    <circle class="spark b" cx="602" cy="150" r="1.6"/>
-    <circle class="spark c" cx="690" cy="24" r="1.8"/>
-    <circle class="spark b" cx="806" cy="62" r="2"/>
-    <circle class="spark c" cx="742" cy="168" r="1.5"/>
-    <circle class="spark" cx="532" cy="120" r="1.4"/>
+    <path d="M-8.2,128.8 L6.4,161.2 L-22.8,161.2 Z M-8.2,147.3 L15.4,189 L-31.9,189 Z M-8.2,165.8 L24.5,216.8 L-41,216.8 Z M-10.2,190.6 h4 V206 h-4 Z" fill="#122a36"/><path d="M26.1,136.6 L39.2,165.8 L13,165.8 Z M26.1,153.3 L47.4,190.7 L4.8,190.7 Z M26.1,169.9 L55.5,215.7 L-3.3,215.7 Z M24.1,192.1 h4 V206 h-4 Z" fill="#122a36"/><path d="M72.3,158.7 L81.2,178.6 L63.4,178.6 Z M72.3,170.1 L86.8,195.6 L57.8,195.6 Z M72.3,181.4 L92.3,212.6 L52.2,212.6 Z M70.3,196.5 h4 V206 h-4 Z" fill="#122a36"/><path d="M106.1,130.7 L120.4,162.3 L91.9,162.3 Z M106.1,148.8 L129.2,189.4 L83,189.4 Z M106.1,166.9 L138.1,216.5 L74.2,216.5 Z M104.1,190.9 h4 V206 h-4 Z" fill="#122a36"/><path d="M141.9,127.6 L156.7,160.5 L127.1,160.5 Z M141.9,146.4 L165.9,188.7 L117.8,188.7 Z M141.9,165.2 L175.2,217 L108.6,217 Z M139.9,190.3 h4 V206 h-4 Z" fill="#122a36"/><path d="M172.2,145.7 L183.6,171 L160.8,171 Z M172.2,160.2 L190.7,192.7 L153.8,192.7 Z M172.2,174.7 L197.8,214.4 L146.7,214.4 Z M170.2,193.9 h4 V206 h-4 Z" fill="#122a36"/><path d="M198,135.3 L211.3,165 L184.6,165 Z M198,152.2 L219.7,190.4 L176.3,190.4 Z M198,169.2 L228,215.9 L168,215.9 Z M196,191.9 h4 V206 h-4 Z" fill="#122a36"/><path d="M242.1,146.5 L253.4,171.5 L230.9,171.5 Z M242.1,160.7 L260.4,192.9 L223.9,192.9 Z M242.1,175 L267.4,214.3 L216.9,214.3 Z M240.1,194.1 h4 V206 h-4 Z" fill="#122a36"/><path d="M265.8,146.2 L277.1,171.3 L254.5,171.3 Z M265.8,160.6 L284.1,192.9 L247.4,192.9 Z M265.8,174.9 L291.1,214.4 L240.4,214.4 Z M263.8,194 h4 V206 h-4 Z" fill="#122a36"/><path d="M310.2,141 L322.5,168.3 L297.9,168.3 Z M310.2,156.6 L330.1,191.7 L290.3,191.7 Z M310.2,172.2 L337.8,215.1 L282.6,215.1 Z M308.2,193 h4 V206 h-4 Z" fill="#122a36"/><path d="M335.6,138.9 L348.3,167.1 L322.9,167.1 Z M335.6,155 L356.2,191.2 L315,191.2 Z M335.6,171.1 L364.1,215.4 L307.1,215.4 Z M333.6,192.6 h4 V206 h-4 Z" fill="#122a36"/><path d="M375.8,148.6 L386.6,172.7 L364.9,172.7 Z M375.8,162.4 L393.4,193.4 L358.2,193.4 Z M375.8,176.2 L400.1,214 L351.4,214 Z M373.8,194.5 h4 V206 h-4 Z" fill="#122a36"/><path d="M409.6,145.6 L421,171 L398.2,171 Z M409.6,160.1 L428.1,192.7 L391.1,192.7 Z M409.6,174.6 L435.2,214.5 L384,214.5 Z M407.6,193.9 h4 V206 h-4 Z" fill="#122a36"/><path d="M435.2,149.4 L445.9,173.2 L424.5,173.2 Z M435.2,163 L452.5,193.5 L417.8,193.5 Z M435.2,176.6 L459.2,213.9 L411.2,213.9 Z M433.2,194.7 h4 V206 h-4 Z" fill="#122a36"/><path d="M481.8,126.2 L496.9,159.7 L466.7,159.7 Z M481.8,145.4 L506.2,188.4 L457.3,188.4 Z M481.8,164.5 L515.6,217.2 L447.9,217.2 Z M479.8,190 h4 V206 h-4 Z" fill="#122a36"/><path d="M510.1,130.3 L524.4,162.1 L495.8,162.1 Z M510.1,148.5 L533.3,189.4 L486.9,189.4 Z M510.1,166.7 L542.2,216.6 L478,216.6 Z M508.1,190.9 h4 V206 h-4 Z" fill="#122a36"/><path d="M548.7,153.2 L558.7,175.4 L538.7,175.4 Z M548.7,165.9 L564.9,194.4 L532.5,194.4 Z M548.7,178.6 L571.1,213.4 L526.3,213.4 Z M546.7,195.4 h4 V206 h-4 Z" fill="#122a36"/><path d="M578.3,155.4 L587.9,176.7 L568.8,176.7 Z M578.3,167.5 L593.8,194.9 L562.8,194.9 Z M578.3,179.7 L599.8,213.1 L556.9,213.1 Z M576.3,195.9 h4 V206 h-4 Z" fill="#122a36"/><path d="M610,141 L622.2,168.3 L597.7,168.3 Z M610,156.6 L629.9,191.7 L590,191.7 Z M610,172.2 L637.5,215.1 L582.4,215.1 Z M608,193 h4 V206 h-4 Z" fill="#122a36"/><path d="M648.3,127.8 L663.1,160.7 L633.6,160.7 Z M648.3,146.6 L672.3,188.8 L624.4,188.8 Z M648.3,165.4 L681.5,216.9 L615.2,216.9 Z M646.3,190.4 h4 V206 h-4 Z" fill="#122a36"/><path d="M677.7,153.6 L687.6,175.6 L667.8,175.6 Z M677.7,166.2 L693.8,194.5 L661.7,194.5 Z M677.7,178.8 L699.9,213.3 L655.5,213.3 Z M675.7,195.5 h4 V206 h-4 Z" fill="#122a36"/><path d="M711.1,154.4 L720.9,176 L701.4,176 Z M711.1,166.7 L727,194.6 L695.3,194.6 Z M711.1,179.1 L733.1,213.2 L689.2,213.2 Z M709.1,195.7 h4 V206 h-4 Z" fill="#122a36"/><path d="M748.6,142.3 L760.6,169 L736.6,169 Z M748.6,157.6 L768.1,192 L729.1,192 Z M748.6,172.9 L775.6,214.9 L721.6,214.9 Z M746.6,193.3 h4 V206 h-4 Z" fill="#122a36"/><path d="M781,142.8 L792.9,169.3 L769,169.3 Z M781,157.9 L800.4,192.1 L761.6,192.1 Z M781,173.1 L807.8,214.9 L754.2,214.9 Z M779,193.4 h4 V206 h-4 Z" fill="#122a36"/><path d="M818.1,147.7 L829.1,172.2 L807.1,172.2 Z M818.1,161.7 L836,193.2 L800.2,193.2 Z M818.1,175.7 L842.9,214.2 L793.4,214.2 Z M816.1,194.3 h4 V206 h-4 Z" fill="#122a36"/><path d="M852,159.1 L860.9,178.8 L843.2,178.8 Z M852,170.4 L866.4,195.7 L837.6,195.7 Z M852,181.6 L871.9,212.6 L832.1,212.6 Z M850,196.6 h4 V206 h-4 Z" fill="#122a36"/>
+    <rect y="120" width="840" height="100" fill="url(#mist)"/>
+    <path d="M12.6,161.7 L21.3,181.2 L3.8,181.2 Z M12.6,172.8 L26.8,197.8 L-1.6,197.8 Z M12.6,183.9 L32.2,214.5 L-7,214.5 Z M10.6,198.7 h4 V208 h-4 Z" fill="#0a1620"/><path d="M62.5,156.3 L72.2,178 L52.7,178 Z M62.5,168.7 L78.3,196.6 L46.6,196.6 Z M62.5,181.1 L84.4,215.2 L40.5,215.2 Z M60.5,197.7 h4 V208 h-4 Z" fill="#0a1620"/><path d="M116.4,170.9 L123.4,186.5 L109.4,186.5 Z M116.4,179.8 L127.8,199.8 L105,199.8 Z M116.4,188.7 L132.1,213.2 L100.7,213.2 Z M114.4,200.6 h4 V208 h-4 Z" fill="#0a1620"/><path d="M176.5,165.1 L184.6,183.1 L168.4,183.1 Z M176.5,175.4 L189.7,198.6 L163.4,198.6 Z M176.5,185.7 L194.7,214 L158.3,214 Z M174.5,199.4 h4 V208 h-4 Z" fill="#0a1620"/><path d="M215.7,154.8 L225.7,177.2 L205.6,177.2 Z M215.7,167.6 L232,196.3 L199.3,196.3 Z M215.7,180.3 L238.2,215.4 L193.1,215.4 Z M213.7,197.4 h4 V208 h-4 Z" fill="#0a1620"/><path d="M284.1,150.5 L295,174.7 L273.2,174.7 Z M284.1,164.3 L301.7,195.4 L266.5,195.4 Z M284.1,178.1 L308.5,216 L259.7,216 Z M282.1,196.5 h4 V208 h-4 Z" fill="#0a1620"/><path d="M338,157.6 L347.6,178.8 L328.5,178.8 Z M338,169.7 L353.5,196.9 L322.6,196.9 Z M338,181.8 L359.4,215.1 L316.6,215.1 Z M336,197.9 h4 V208 h-4 Z" fill="#0a1620"/><path d="M391.1,177.2 L396.9,190.2 L385.3,190.2 Z M391.1,184.6 L400.5,201.2 L381.7,201.2 Z M391.1,192 L404.1,212.3 L378,212.3 Z M389.1,201.8 h4 V208 h-4 Z" fill="#0a1620"/><path d="M438.8,160 L447.8,180.1 L429.7,180.1 Z M438.8,171.5 L453.5,197.4 L424,197.4 Z M438.8,183 L459.1,214.7 L418.4,214.7 Z M436.8,198.4 h4 V208 h-4 Z" fill="#0a1620"/><path d="M489.9,151.1 L500.7,175 L479.2,175 Z M489.9,164.7 L507.4,195.5 L472.5,195.5 Z M489.9,178.4 L514.1,216 L465.8,216 Z M487.9,196.6 h4 V208 h-4 Z" fill="#0a1620"/><path d="M526.8,173.9 L533.3,188.2 L520.4,188.2 Z M526.8,182.1 L537.3,200.5 L516.4,200.5 Z M526.8,190.3 L541.3,212.8 L512.4,212.8 Z M524.8,201.2 h4 V208 h-4 Z" fill="#0a1620"/><path d="M579.8,174.8 L586,188.7 L573.5,188.7 Z M579.8,182.7 L590,200.7 L569.6,200.7 Z M579.8,190.7 L593.9,212.7 L565.7,212.7 Z M577.8,201.4 h4 V208 h-4 Z" fill="#0a1620"/><path d="M631.9,177.7 L637.6,190.4 L626.1,190.4 Z M631.9,185 L641.2,201.3 L622.6,201.3 Z M631.9,192.3 L644.7,212.2 L619,212.2 Z M629.9,201.9 h4 V208 h-4 Z" fill="#0a1620"/><path d="M695.3,149.6 L706.3,174.1 L684.3,174.1 Z M695.3,163.6 L713.2,195.2 L677.4,195.2 Z M695.3,177.6 L720.1,216.2 L670.5,216.2 Z M693.3,196.3 h4 V208 h-4 Z" fill="#0a1620"/><path d="M738.2,174 L744.7,188.3 L731.8,188.3 Z M738.2,182.2 L748.7,200.5 L727.8,200.5 Z M738.2,190.3 L752.7,212.8 L723.8,212.8 Z M736.2,201.2 h4 V208 h-4 Z" fill="#0a1620"/><path d="M790.4,157.8 L799.9,178.9 L781,178.9 Z M790.4,169.8 L805.9,196.9 L775,196.9 Z M790.4,181.9 L811.8,215 L769.1,215 Z M788.4,198 h4 V208 h-4 Z" fill="#0a1620"/><path d="M843.4,164.3 L851.6,182.7 L835.1,182.7 Z M843.4,174.8 L856.7,198.4 L830,198.4 Z M843.4,185.3 L861.9,214.1 L824.8,214.1 Z M841.4,199.3 h4 V208 h-4 Z" fill="#0a1620"/>
 
-    <g transform="translate(648 104)"><g class="float"><use href="#acorn" transform="scale(2.1)"/></g></g>
-    <g transform="translate(738 62)"><g class="float b"><use href="#acorn" transform="scale(1.25) rotate(14)"/></g></g>
-    <g transform="translate(766 138)"><g class="float c"><use href="#acorn" transform="scale(0.9) rotate(-18)"/></g></g>
-
-    <text class="title" x="46" y="92">Hi there, I'm James</text>
-
-    <text class="mono prompt" x="48" y="140">&gt;</text>
-
-    <g class="phrase p1">
-      <text class="mono typed" x="76" y="140" textLength="214.2" lengthAdjust="spacing">aka Mr. Squirrely</text>
-      <rect class="cover" x="76" y="118" width="214.2" height="30"/>
-      <g class="slide"><rect class="caret" x="78" y="121" width="11" height="23" rx="1"/></g>
+    <!-- Branch and the squirrel wizard sitting on it, in front of the moon. -->
+    <g class="tail">
+      <path d="M850,158 C790,150 730,150 606,142" fill="none" stroke="#0b0817" stroke-width="10" stroke-linecap="round"/>
+      <path d="M760,151 C770,138 786,134 798,126 M640,144 C630,152 622,160 606,162" fill="none" stroke="#0b0817" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#123226"><ellipse cx="801" cy="123" rx="9" ry="4.5" transform="rotate(-35 801 123)"/><ellipse cx="602" cy="164" rx="9" ry="4.5" transform="rotate(-20 602 164)"/></g>
+      <g transform="translate(632 40)"><g fill="#0b0817">
+      <path d="M58,100 C100,106 112,62 92,42 C78,28 56,36 62,54 C66,64 78,60 77,70 C76,84 70,92 58,96 Z"/>
+      <ellipse cx="48" cy="80" rx="19" ry="24"/>
+      <ellipse cx="40" cy="102" rx="15" ry="5"/>
+      <circle cx="42" cy="48" r="14"/>
+      <ellipse cx="30" cy="53" rx="8" ry="5.5"/>
+      <path d="M48,38 L54,24 L60,42 Z"/>
+      <path d="M22,40 L44,2 C50,-2 54,2 52,8 C50,5 47,5 46,8 L62,40 Z"/>
+      <ellipse cx="42" cy="40" rx="25" ry="5"/>
+      <path d="M40,70 C30,66 22,68 20,74 C24,78 32,78 40,76 Z"/>
     </g>
-    <g class="phrase p2">
-      <text class="mono typed" x="76" y="140" textLength="264.6" lengthAdjust="spacing">C# and .NET developer</text>
-      <rect class="cover" x="76" y="118" width="264.6" height="30"/>
-      <g class="slide"><rect class="caret" x="78" y="121" width="11" height="23" rx="1"/></g>
+    <g transform="translate(17 72) scale(0.34) rotate(-20)"><g>
+  <path d="M-13,-4 C-13,14 -4,22 0,25 C4,22 13,14 13,-4 Z" fill="#e0a84a"/>
+  <path d="M-7,0 C-7,10 -3,16 -1,19" fill="none" stroke="#f6d089" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M-16,-3 C-16,-19 16,-19 16,-3 Z" fill="#8a5a2b"/>
+  <path d="M-11,-9 L-5,-4 M-4,-13 L2,-4 M4,-13 L9,-5" stroke="#6b431d" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M0,-15 C0,-20 2,-23 5,-25" fill="none" stroke="#6b431d" stroke-width="3" stroke-linecap="round"/>
+</g></g>
+    <path d="M27,37 L57,37" stroke="#ffd800" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+    <path d="M40,22 l1.5,3.2 3.5,0.4 -2.6,2.4 0.7,3.5 -3.1,-1.8 -3.1,1.8 0.7,-3.5 -2.6,-2.4 3.5,-0.4 Z" fill="#ffd800"/></g>
     </g>
-    <g class="phrase p3">
-      <text class="mono typed" x="76" y="140" textLength="390.6" lengthAdjust="spacing">building tools for storytellers</text>
-      <rect class="cover" x="76" y="118" width="390.6" height="30"/>
-      <g class="slide"><rect class="caret" x="78" y="121" width="11" height="23" rx="1"/></g>
-    </g>
-    <g class="phrase p4">
-      <text class="mono typed" x="76" y="140" textLength="415.8" lengthAdjust="spacing">learning Unity, one bug at a time</text>
-      <rect class="cover" x="76" y="118" width="415.8" height="30"/>
-      <g class="slide"><rect class="caret" x="78" y="121" width="11" height="23" rx="1"/></g>
-    </g>
+
+    <g transform="translate(70 176)"><circle class="fly f0" r="2.2"/></g><g transform="translate(150 30)"><circle class="fly f1" r="2.2"/></g><g transform="translate(248 168)"><circle class="fly f2" r="2.2"/></g><g transform="translate(352 44)"><circle class="fly f3" r="2.2"/></g><g transform="translate(436 172)"><circle class="fly f0" r="2.2"/></g><g transform="translate(520 150)"><circle class="fly f1" r="2.2"/></g><g transform="translate(470 30)"><circle class="fly f2" r="2.2"/></g><g transform="translate(30 60)"><circle class="fly f3" r="2.2"/></g>
+
+    <text class="title" x="46" y="98">Hi there, I'm James</text>
+    <path class="rune" d="M56,128 l2.4,6 6,2.4 -6,2.4 -2.4,6 -2.4,-6 -6,-2.4 6,-2.4 Z"/>
+    <text class="phrase p1" x="76" y="144">aka Mr. Squirrely, at your service</text>
+    <text class="phrase p2" x="76" y="144">squirrel artificer of C# and .NET</text>
+    <text class="phrase p3" x="76" y="144">forging tools for storytellers</text>
+    <text class="phrase p4" x="76" y="144">brewing a secret game in the hollow</text>
 
     <!-- Pan pride stripes -->
     <g class="stripes">
-      <rect y="185" width="840" height="5" fill="#ff218c"/>
-      <rect y="190" width="840" height="5" fill="#ffd800"/>
-      <rect y="195" width="840" height="5" fill="#21b1ff"/>
+      <rect y="205" width="840" height="5" fill="#ff218c"/>
+      <rect y="210" width="840" height="5" fill="#ffd800"/>
+      <rect y="215" width="840" height="5" fill="#21b1ff"/>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="839" height="199" rx="15.5" fill="none" stroke="#30363d"/>
+  <rect x="0.75" y="0.75" width="838.5" height="218.5" rx="15.25" fill="none" stroke="#d9b36c" stroke-width="1.5"/>
 </svg>
